@@ -32,8 +32,8 @@ I’m a passionate **IT student** from Nepal, exploring the world of **software 
 
 ## 📫 Connect with me →
 
-- GitHub: https://github.com/YOUR_USERNAME  
-- Email: your_email@gmail.com  
+- GitHub: https://github.com/himanshuthapa61  
+- Email: himanshuthapa61@gmail.com  
 
 ---
 
